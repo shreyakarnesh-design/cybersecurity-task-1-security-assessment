@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pink SecureLab</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>💗 Pink SecureLab</h2>
+
+    <nav>
+        <button onclick="showPage('home')">Home</button>
+        <button onclick="showPage('dashboard')">Dashboard</button>
+        <button onclick="showPage('scan')">Security Scan</button>
+        <button onclick="showPage('reports')">Reports</button>
+        <button onclick="showPage('about')">About</button>
+        <button onclick="logout()">Logout</button>
+    </nav>
+</header>
+
+<section id="home" class="page">
+    <h1>Welcome to Pink SecureLab 🌸</h1>
+    <p>Your Personal Web Security Assessment Platform</p>
+    <button onclick="showPage('dashboard')">Visit Dashboard</button>
+</section>
+
+<section id="dashboard" class="page">
+    <h1>Dashboard</h1>
+
+    <div class="cards">
+        <div class="card">
+            <h2>06</h2>
+            <p>Security Checks</p>
+        </div>
+
+        <div class="card">
+            <h2>04</h2>
+            <p>Risk Categories</p>
+        </div>
+
+        <div class="card">
+            <h2>01</h2>
+            <p>Project</p>
+        </div>
+    </div>
+
+    <button onclick="showPage('scan')">Start Security Scan</button>
+</section>
+
+<section id="scan" class="page">
+    <h1>Security Scan</h1>
+    <p>Check your demo website security.</p>
+
+    <button onclick="checkSecurity()">Start Scan</button>
+    <h3 id="result"></h3>
+</section>
+
+<section id="reports" class="page">
+    <h1>Security Reports</h1>
+
+    <div class="card">
+        <h3>Assessment Report</h3>
+        <p>View your security assessment result.</p>
+
+        <button onclick="generateReport()">View Report</button>
+        <p id="report"></p>
+    </div>
+</section>
+
+<section id="about" class="page">
+    <h1>About Pink SecureLab</h1>
+
+    <p>Pink SecureLab is a Web Security Assessment demonstration project.</p>
+    <p>It helps users understand basic web security checks.</p>
+</section>
+
+<footer>
+    <h3>Pink SecureLab</h3>
+    <p>Cyber Security Project - Task 1</p>
+    <p>2026 All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
